@@ -1,0 +1,266 @@
+body {
+    margin: 0;
+    background: #f5f6f8;
+    color: #242a33;
+    font-family: "DM Sans", "Segoe UI", sans-serif;
+}
+
+.app-shell {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 86% 0%, rgba(231, 197, 104, 0.18), transparent 32rem),
+        #f5f6f8;
+}
+
+.page-header {
+    padding: 46px max(calc((100vw - 1320px) / 2), 5vw) 34px;
+    background: linear-gradient(115deg, #fffdf7 0%, #fff 58%, #fbf6e8 100%);
+    border-bottom: 1px solid #eee8d7;
+}
+
+.eyebrow {
+    color: #a17b1d;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+}
+
+.page-title {
+    margin: 8px 0 3px;
+    color: #252a31;
+    font-family: "Manrope", "Segoe UI", sans-serif;
+    font-size: clamp(29px, 4vw, 40px);
+    font-weight: 800;
+}
+
+.page-subtitle {
+    margin: 0;
+    color: #7a818a;
+    font-size: 15px;
+}
+
+.dashboard-container {
+    max-width: 1370px;
+    padding: 28px 28px 42px;
+}
+
+.filter-panel {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: nowrap;
+    gap: 20px;
+    margin: 0 0 13px;
+    padding: 22px 22px 20px;
+    background: #fff;
+    border: 1px solid #eceef1;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(37, 42, 49, 0.035);
+}
+
+.filter-control {
+    flex: 0 0 auto;
+}
+
+.date-control {
+    min-width: 290px;
+}
+
+.control-label {
+    display: block;
+    margin-bottom: 9px;
+    color: #68717d;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.date-picker {
+    display: block;
+}
+
+.date-picker .DateInput_input {
+    padding: 8px 10px;
+    color: #343a40;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.quick-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.period-control .control-label {
+    white-space: nowrap;
+}
+
+.period-dropdown {
+    min-width: 115px;
+}
+
+.period-dropdown .Select-control {
+    height: 38px;
+    border: 1px solid #d8dee9;
+    border-radius: 8px;
+}
+
+.period-dropdown .Select.is-focused > .Select-control,
+.period-dropdown .Select-control:hover {
+    border-color: #c6931f;
+    box-shadow: 0 0 0 1px #c6931f;
+}
+
+.period-dropdown .Select-value,
+.period-dropdown .Select-placeholder {
+    line-height: 36px;
+}
+
+.quick-filters .btn {
+    border-color: #e6e8eb;
+    color: #626b77;
+    font-weight: 600;
+}
+
+.quick-filters .btn:hover {
+    border-color: #d7bd75;
+    background: #fffaf0;
+    color: #866614;
+}
+
+.update-button {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    height: 38px;
+    margin-left: auto;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 8px;
+    background: #c6931f;
+    color: #fff;
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: 0 4px 10px rgba(198, 147, 31, 0.2);
+    cursor: pointer;
+}
+
+.update-button:hover,
+.update-button:focus {
+    background: #ad7f16;
+    color: #fff;
+}
+
+.status-text {
+    min-height: 27px;
+    padding: 9px 3px 7px;
+    color: #7b838e;
+    font-size: 12px;
+}
+
+.kpi-section {
+    margin: 5px 0 19px;
+}
+
+.kpi-card,
+.content-card {
+    border: 1px solid #eceef1;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 5px 20px rgba(37, 42, 49, 0.035);
+}
+
+.kpi-card .card-body {
+    min-height: 128px;
+    padding: 19px 20px 16px;
+}
+
+.kpi-title {
+    color: #747d88;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.kpi-value {
+    margin-top: 11px;
+    color: #242a33;
+    font-family: "Manrope", "Segoe UI", sans-serif;
+    font-size: clamp(22px, 2.5vw, 29px);
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.kpi-detail {
+    margin-top: 5px;
+    color: #9299a2;
+    font-size: 11px;
+}
+
+.chart-card,
+.table-card {
+    margin-bottom: 18px;
+}
+
+.chart-card .card-body,
+.table-card .card-body {
+    padding: 22px 24px;
+}
+
+.chart-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.section-title {
+    margin: 0;
+    color: #2b3038;
+    font-family: "Manrope", "Segoe UI", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.section-caption {
+    margin: 5px 0 0;
+    color: #8a929c;
+    font-size: 12px;
+}
+
+.ma-toggle {
+    color: #646d78;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.ma-toggle .form-check-input:checked {
+    border-color: #637da9;
+    background-color: #637da9;
+}
+
+.page-footer {
+    padding: 2px 0 0;
+    color: #9aa1aa;
+    font-size: 11px;
+    text-align: center;
+}
+
+@media (max-width: 767px) {
+    .page-header {
+        padding: 34px 22px 27px;
+    }
+
+    .dashboard-container {
+        padding: 18px 14px 30px;
+    }
+
+    .filter-panel {
+        padding: 18px 16px;
+        overflow-x: auto;
+    }
+
+    .chart-card .card-body,
+    .table-card .card-body {
+        padding: 17px 14px;
+    }
+}

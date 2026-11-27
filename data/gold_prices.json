@@ -1,0 +1,1514 @@
+[
+  {
+    "date": "2025-11-26",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4165.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-11-28",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4254.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-01",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4274.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-02",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4220.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-03",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4232.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-04",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4243.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-05",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4243.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-08",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4217.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-09",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4236.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-10",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4224.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-11",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4313.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-12",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4328.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-15",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4335.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-16",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4332.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-17",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4373.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-18",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4364.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-19",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4387.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-22",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4469.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-23",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4505.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-24",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4502.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-26",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4552.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-29",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4343.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-30",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4386.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2025-12-31",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4341.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-02",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4329.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-05",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4451.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-06",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4496.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-07",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4462.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-08",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4460.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-09",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4500.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-12",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4614.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-13",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4599.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-14",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4635.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-15",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4623.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-16",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4595.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-20",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4765.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-21",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4837.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-22",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4913.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-23",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4979.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-26",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5082.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-27",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5082.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-28",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5303.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-29",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5318.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-01-30",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4745.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-02",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4652.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-03",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4935.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-04",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4950.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-05",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4889.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-06",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4979.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-09",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5079.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-10",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5031.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-11",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5098.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-12",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4948.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-13",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5046.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-17",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4905.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-18",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5009.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-19",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4997.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-20",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5080.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-23",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5225.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5176.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-25",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5226.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-26",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5194.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-02-27",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5247.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-02",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5311.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-03",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5123.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-04",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5134.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-05",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5078.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-06",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5158.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-09",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5103.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-10",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5242.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-11",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5179.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-12",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5125.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-13",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5061.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-16",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5002.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-17",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 5008.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-18",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4896.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-19",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4605.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-20",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4574.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-23",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4407.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-24",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4402.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-25",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4552.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-26",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4376.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-27",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4492.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-30",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4526.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-03-31",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4647.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-01",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4813.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-02",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4679.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-06",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4684.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-07",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4684.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-08",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4777.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-09",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4818.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-10",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4787.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-13",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4767.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-14",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4850.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-15",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4823.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-16",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4808.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-17",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4879.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-20",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4828.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-21",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4719.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-22",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4753.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-23",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4724.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-24",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4740.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-27",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4693.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-28",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4608.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-29",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4561.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-04-30",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4629.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-01",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4644.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-04",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4533.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-05",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4568.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-06",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4694.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-07",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4710.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-08",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4730.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-11",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4728.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-12",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4686.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-13",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4706.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-14",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4685.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-15",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4561.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-18",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4558.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-19",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4511.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-20",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4535.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-21",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4542.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-22",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4523.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-26",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4502.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-27",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4448.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-28",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4499.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-05-29",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4593.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-01",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4506.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-02",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4519.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-03",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4466.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-04",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4505.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-05",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4365.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-08",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4363.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-09",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4286.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-10",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4133.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-11",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4114.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-12",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4238.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-15",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4351.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-16",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4354.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-17",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4381.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-18",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4245.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-22",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4202.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-23",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4149.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-24",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4008.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-25",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4047.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-26",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4096.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-29",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4038.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-06-30",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4038.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-01",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4082.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-02",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4125.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-06",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4167.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-07",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4157.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-08",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4082.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-09",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4140.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-10",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4113.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-13",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4005.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-14",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4069.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-15",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4051.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-16",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3992.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-17",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4018.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-20",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4015.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-21",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4076.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-22",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4151.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-23",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4050.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-24",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4070.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-27",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4077.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-28",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4038.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-29",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4036.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-30",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4100.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-07-31",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4107.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-03",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4090.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-04",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4152.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-05",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4305.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-06",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4299.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-07",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4399.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-10",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4419.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-11",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4441.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-12",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4467.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-13",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4420.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-14",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4437.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-17",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4473.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-18",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4420.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-19",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4545.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-20",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4571.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-21",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4680.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-24",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4697.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-25",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4694.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-26",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4653.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-27",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4664.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-28",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4529.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-08-31",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4481.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-01",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4396.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-02",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4414.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-03",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4539.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-04",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4476.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-08",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4439.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-09",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4460.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-10",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4407.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-11",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4408.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-14",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4351.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-15",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4332.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-16",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4387.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-17",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4399.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-18",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4424.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-21",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4383.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-22",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4376.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-23",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4318.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-24",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4298.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-25",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4321.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-28",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4168.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-29",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4179.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-09-30",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4186.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-01",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4202.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-02",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4162.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-05",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4156.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-06",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4187.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-07",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4140.7,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-08",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4157.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-09",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4216.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-12",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4190.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-13",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4177.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-14",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4107.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-15",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4170.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-16",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4181.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-19",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4160.1,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-20",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4142.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-21",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4150.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-22",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4060.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-23",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4007.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-26",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4038.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-27",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4074.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-28",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4051.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-29",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4031.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-10-30",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3898.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-02",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3969.6,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-03",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3940.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-04",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4073.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-05",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4113.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-06",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4074.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-09",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4114.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-10",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4030.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-11",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 4000.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-12",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3885.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-13",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3886.3,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-16",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3853.0,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-17",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3864.2,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-18",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3741.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-19",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3685.5,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-20",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3515.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-23",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3651.4,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-24",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3561.9,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-25",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3535.8,
+    "source": "Yahoo Finance Chart API"
+  },
+  {
+    "date": "2026-11-27",
+    "symbol": "GC=F",
+    "close_usd_per_ounce": 3687.0,
+    "source": "Yahoo Finance Chart API"
+  }
+]
